@@ -188,7 +188,7 @@ export default function Home() {
               name="name"
               value={formData.name}
               onChange={handleChange}
-              className={`w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent outline-none transition ${
+              className={`w-full px-4 py-3 border dark:text-gray-700 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent outline-none transition ${
                 errors.name ? 'border-red-500' : 'border-gray-300'
               }`}
               placeholder="Enter your full name"
@@ -209,7 +209,7 @@ export default function Home() {
               name="phoneNumber"
               value={formData.phoneNumber}
               onChange={handleChange}
-              className={`w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent outline-none transition ${
+              className={`w-full px-4 py-3 border dark:text-gray-700 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent outline-none transition ${
                 errors.phoneNumber ? 'border-red-500' : 'border-gray-300'
               }`}
               placeholder="Enter phone number"
@@ -230,7 +230,7 @@ export default function Home() {
               name="emailAddress"
               value={formData.emailAddress}
               onChange={handleChange}
-              className={`w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent outline-none transition ${
+              className={`w-full px-4 py-3 border dark:text-gray-700 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent outline-none transition ${
                 errors.emailAddress ? 'border-red-500' : 'border-gray-300'
               }`}
               placeholder="Enter email address"
@@ -250,7 +250,7 @@ export default function Home() {
               name="bankAccount"
               value={formData.bankAccount}
               onChange={handleChange}
-              className={`w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent outline-none transition appearance-none bg-white ${
+              className={`w-full px-4 py-3 border dark:text-gray-700 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent outline-none transition appearance-none bg-white ${
                 errors.bankAccount ? 'border-red-500' : 'border-gray-300'
               }`}
             >
@@ -275,7 +275,7 @@ export default function Home() {
               name="businessName"
               value={formData.businessName}
               onChange={handleChange}
-              className={`w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent outline-none transition ${
+              className={`w-full px-4 py-3 border rounded-lg dark:text-gray-700 focus:ring-2 focus:ring-red-500 focus:border-transparent outline-none transition ${
                 errors.businessName ? 'border-red-500' : 'border-gray-300'
               }`}
               placeholder="Enter business name"
@@ -295,7 +295,7 @@ export default function Home() {
               name="businessLocation"
               value={formData.businessLocation}
               onChange={handleChange}
-              className={`w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent outline-none transition appearance-none bg-white ${
+              className={`w-full px-4 py-3 border rounded-lg dark:text-gray-700 focus:ring-2 focus:ring-red-500 focus:border-transparent outline-none transition appearance-none bg-white ${
                 errors.businessLocation ? 'border-red-500' : 'border-gray-300'
               }`}
             >
@@ -319,7 +319,7 @@ export default function Home() {
               name="businessSector"
               value={formData.businessSector}
               onChange={handleChange}
-              className={`w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent outline-none transition appearance-none bg-white ${
+              className={`w-full px-4 py-3 border rounded-lg dark:text-gray-700 focus:ring-2 focus:ring-red-500 focus:border-transparent outline-none transition appearance-none bg-white ${
                 errors.businessSector ? 'border-red-500' : 'border-gray-300'
               }`}
             >
